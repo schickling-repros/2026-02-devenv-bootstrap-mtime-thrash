@@ -65,4 +65,4 @@ In interactive shells, every prompt check sees stale bootstrap mtimes, which tri
 
 ## Upstream issue
 
-TODO: link issue
+https://github.com/cachix/devenv/issues/2486
